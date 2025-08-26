@@ -6,24 +6,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Multiplication Tables</title>
     <style>
-
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
             list-style: none;
-font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
         }
 
         body {
             padding: 2rem;
-            padding-inline: min(5rem,5vw);
+            padding-inline: min(5rem, 5vw);
         }
 
         h1 {
-            font-size: clamp(20px,3.5rem,5vw);
+            font-size: clamp(20px, 3.5rem, 5vw);
             margin-bottom: 1rem;
-                font-family: 'Courier New', Courier, monospace;
+            font-family: 'Courier New', Courier, monospace;
         }
 
         p {
@@ -31,12 +30,14 @@ font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
             color: #333;
             margin-bottom: 1rem;
         }
-h1, h3 {
+
+        h1,
+        h3 {
             text-transform: uppercase;
 
-color: #01053bff;
+            color: #01053bff;
 
-}
+        }
 
         h3 {
             max-width: fit-content;
@@ -63,6 +64,7 @@ color: #01053bff;
             border-radius: 10px;
             gap: 0.7rem;
         }
+
         .single-table ol {
             display: flex;
             flex-direction: column;
@@ -88,22 +90,22 @@ color: #01053bff;
         up to 30 multiplied by one to 30 multiplied by 20.</p>
     <p>This is useful for mathematical calculations and for learning.</p>
     <p>Have fun!</p>
-<div class='tables'>
-    <?php
+    <div class='tables'>
+        <?php
         for ($i = 1; $i < 31; $i++) {
             ?>
-    <div class="single-table">
-        <h3>Multiplication Table for Number:
-            <?php echo " $i";?>
-        </h3>
-        <ol>
-            <?php for ($j = 1; $j < 21; $j++) {
+        <div class="single-table">
+            <h3>Multiplication Table for Number:
+                <?php echo " $i";?>
+            </h3>
+            <ol>
+                <?php for ($j = 1; $j < 21; $j++) {
                 echo "<li>$i x $j = " .$i * $j . "</li>";
             }?>
-        </ol>
-    </div>
+            </ol>
+        </div>
 
-    <?php
+        <?php
         }
     ?>
     </div>
